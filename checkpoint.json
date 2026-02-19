@@ -1,0 +1,16 @@
+{
+    "last_video_path": "F:/aashish/major project/KOA_csv/output/visualization\\001_KOA_01_SV.mp4",
+    "last_frame_index": 0,
+    "annotations": [
+        {
+            "file_name": "001_KOA_01_EL.mp4",
+            "start_frame": 39,
+            "end_frame": 185
+        },
+        {
+            "file_name": "001_KOA_01_EL.mp4",
+            "start_frame": 234,
+            "end_frame": 340
+        }
+    ]
+}
